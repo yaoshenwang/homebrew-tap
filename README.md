@@ -1,23 +1,23 @@
-# Homebrew Tap for cmux
+# Homebrew Tap for remux
 
-This is the official Homebrew tap for [cmux](https://github.com/manaflow-ai/cmux), a Ghostty-based macOS terminal with vertical tabs for AI coding agents.
+This is the official Homebrew tap for [remux](https://github.com/yaoshenwang/remux), a Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents.
 
 ## Installation
 
 ```bash
-brew tap manaflow-ai/cmux
-brew install --cask cmux
+brew tap yaoshenwang/homebrew-tap
+brew install --cask remux
 ```
 
 ## Updating
 
 ```bash
-brew upgrade --cask cmux
+brew upgrade --cask remux
 ```
 
 ## Uninstalling
 
 ```bash
-brew uninstall --cask cmux
-brew untap manaflow-ai/cmux
+brew uninstall --cask remux
+brew untap yaoshenwang/homebrew-tap
 ```
